@@ -1,2 +1,3 @@
-# shaik-noorah-sumaya-portfolio
-Shaik Noorah Sumaya’s portfolio, projects and professional experience.
+# Shaik Noorah Sumaya
+
+[Career portfolio](https://sumaya18.github.io/shaik-noorah-sumaya-portfolio/) · [QA and web development portfolio](https://sumaya18.github.io/shaik-noorah-sumaya-portfolio/qa-web/)
